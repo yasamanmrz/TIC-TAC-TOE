@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/stylesheet/output.css">
+  <link rel="stylesheet" href="assets/stylesheet/master.css">
+</head>
+<body class="bg-gradient-to-br from-[#050816] via-[#140021] to-[#090014] overflow-x-hidden overflow-y-auto">
+<section class="w-full min-h-screen flex flex-col lg:flex-row justify-between items-center border relative">
+  <div class="w-full lg:w-[30%] h-auto lg:h-full flex items-center justify-center">
+    <div class="w-80 h-80 rounded-full bg-cyan-400/20 blur-3xl absolute left-10 top-20 animate-pulse"></div>
+  </div>
+  <div class="hidden lg:flex lg:w-30% justify-center items-center">
+      <!-- /////////////////////// -->
+ <div class="relative lg:fixed left-auto lg:left-20 bottom-auto lg:bottom-auto lg:top-42 translate-x-0 z-50 mt-0 lg:mt-0 flex justify-center">
+  <div class="group w-[90vw] max-w-72 rounded-[35px] border border-cyan-400/20 bg-white/5 backdrop-blur-2xl p-6 shadow-[0_0_40px_rgba(34,211,238,.15)] hover:shadow-[0_0_60px_rgba(236,72,153,.35)] transition-all duration-500 overflow-hidden relative">
+    <div class="absolute -top-10 -left-10 w-40 h-40 bg-cyan-400/20 blur-3xl rounded-full animate-pulse"></div>
+    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-pink-500/20 blur-3xl rounded-full animate-pulse"></div>
+    <div class="relative w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 mx-auto rounded-full overflow-hidden border-4 border-cyan-400 shadow-[0_0_35px_#22d3ee] transition-all duration-500 animate-[float_4s_ease-in-out_infinite]">
+      <img src="assets/img/yasi.jpg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative text-center mt-6">
+      <h2 class="text-lg sm:text-xl lg:text-2xl font-black tracking-[3px] lg:tracking-[6px] text-white drop-shadow-[0_0_12px_#22d3ee]">YASAMAN MIRZAEI</h2>
+      <p class="mt-2 text-cyan-300 tracking-[4px] text-sm">FRONT-END DEVELOPER</p>
+    </div>
+    <div class="relative mt-8 flex justify-center gap-2 sm:gap-4 flex-wrap">
+      <a href="https://github.com/yasamanmrz" target="_blank" class="socialBtn">GITHUB</a>
+      <a href="https://www.linkedin.com/in/yasaman-mirzaei-b9499537b" target="_blank" class="socialBtn">LINKEDIN</a>
+      <a href="https://www.instagram.com/yasaman_dev?igsh=MWZkMGNmazlidTV3cQ==" target="_blank" class="socialBtn">INSTAGRAM</a>
+    </div>
+    <div class="relative mt-8 text-center text-xs tracking-[4px] text-white/40 animate-pulse">
+      CREATED WITH ❤️
+    </div>
+  </div>
+
+</div>
+  </div>
+  <div class="w-full lg:w-[40%] h-auto lg:h-full flex flex-col justify-center items-center relative z-10 px-4 py-10">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white mb-8 tracking-[4px] md:tracking-[8px] lg:tracking-[10px] drop-shadow-[0-0-15px-#22d3ee] animate-pulse text-center">TIC TAC TOE</h1>
+    <div class="box w-[90vw] max-w-[440px] aspect-square bg-white/10 backdrop-blur-2xl border border-cyan-400/30 rounded-[35px] shadow-[0-0-60px-rgba(34,211,238,0.45),0-0-120px-rgba(236,72,153,0,0.25)] flex flex-wrap overflow-hidden *:w-[33.333%] *:h-[33.333%] *:flex *:items-center *:justify-center *:border *:border-pink-400/20 *:text-5xl md:*:text-5xl lg:*:text-6xl *:font-black *:cursor-pointer *:bg-white/5 *:transition-all *:duration-300 *:backdrop-blur-md  *:hover:bg-gradient-to-br *:hover:from-cyan-400/30 *:hover:to-pink-500/30 *:hover:shadow-[0-0-25px-rgba(236,72,153,0.7)] *:select-none *:hover:scale-95 *:drop-shadow-[0-0-12px-#fff]">
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+      <div data-status="off"></div>
+    </div>
+    <div id="resultBox" class="hidden absolute inset-0 bg-black/40 backdrop-blur-sm flex justify-center items-center z-50">
+      <div class="bg-white/10 border border-cyan-400/3 backdrop-blur-xl px-14 py-10 rounded-3xl shadow-[0-0-40px-rgba(34,211,238,0.5)] text-center">
+        <h2 id="resultText" class="text-4xl font-black text-white mb-6 tracking-wider"></h2>
+        <button onclick="_again()" class="px-8 py-3 rounded-2xl bg-gradient-to-r from-cyan-400 to-pink-500 text-white font-bold hover:scale-105 transition-all">PLAY AGAIN</button>
+      </div>
+    </div>
+  </div>
+  <div class="w-full lg:w-[30%] h-auto lg:h-full flex flex-col items-center justify-center p-2">
+    <!-- /////////////player turn/////////////////// -->
+    <div class="mb-6 px-6 py-3 rounded-2xl border border-cyan-400/30 bg-white/5 backdrop-blur-xl text-center shadow-[0-0-20px-rgba(34,211,238,0.25)]">
+      <p class="text-xs sm:text-sm tracking-[4px] text-cyan-300 mb-2">CURRENT TURN</p>
+      <span id="currentPlayer" class="text-3xl sm:text-4xl font-black text-white drop-shadow-[0-0-12px-#22d3ee]">X</span>
+     </div>
+    <!-- /////////////player turn/////////////////// -->
+    <!-- //////////////////////score board///////////////////// -->
+    <div class="w-full max-w-[520px] mb-6 grid grid-cols-3 gap-3">
+      <div class="bg-white/5 border border-cyan-400/20 backdrop-blur-xl  rounded-2xl py-4 text-center">
+        <p class="text-cyan-300 text-xs sm:text-sm tracking-[3px]">PLAYER X</p>
+        <h3 id="scoreX" class="text-2xl sm:text-3xl font-black text-white mt-2">0</h3>
+      </div>
+      <div class="bg-white/5 border border-pink-400/20 backdrop-blur-xl  rounded-2xl py-4 text-center">
+        <p class="text-pink-300 text-xs sm:text-sm tracking-[3px]">DRAWS</p>
+        <h3 id="scoreDraw" class="text-2xl sm:text-3xl font-black text-white mt-2">0</h3>
+      </div>
+      <div class="bg-white/5 border border-cyan-400/20 backdrop-blur-xl  rounded-2xl py-4 text-center">
+        <p class="text-cyan-300 text-xs sm:text-sm tracking-[3px]">PLAYER O</p>
+        <h3 id="scoreO" class="text-2xl sm:text-3xl font-black text-white mt-2">0</h3>
+      </div>
+    </div>
+    <!-- //////////////////////score board///////////////////// -->
+
+    <div class="w-80 h-80 rounded-full bg-pink-500/30 blur-3xl absolute right-10 bottom-20 animate-pulse"></div>
+  </div>
+</section>
+<div class="w-full flex justify-center py-10 lg:hidden">
+  <!-- /////////////////////// -->
+ <div class="relative lg:fixed left-auto lg:left-20 bottom-auto lg:bottom-auto lg:top-42 translate-x-0 z-50 mt-0 lg:mt-0 flex justify-center">
+  <div class="group w-[90vw] max-w-72 rounded-[35px] border border-cyan-400/20 bg-white/5 backdrop-blur-2xl p-6 shadow-[0_0_40px_rgba(34,211,238,.15)] hover:shadow-[0_0_60px_rgba(236,72,153,.35)] transition-all duration-500 overflow-hidden relative">
+    <div class="absolute -top-10 -left-10 w-40 h-40 bg-cyan-400/20 blur-3xl rounded-full animate-pulse"></div>
+    <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-pink-500/20 blur-3xl rounded-full animate-pulse"></div>
+    <div class="relative w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 mx-auto rounded-full overflow-hidden border-4 border-cyan-400 shadow-[0_0_35px_#22d3ee] transition-all duration-500 animate-[float_4s_ease-in-out_infinite]">
+      <img src="assets/img/yasi.jpg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative text-center mt-6">
+      <h2 class="text-lg sm:text-xl lg:text-2xl font-black tracking-[3px] lg:tracking-[6px] text-white drop-shadow-[0_0_12px_#22d3ee]">YASAMAN MIRZAEI</h2>
+      <p class="mt-2 text-cyan-300 tracking-[4px] text-sm">FRONT-END DEVELOPER</p>
+    </div>
+    <div class="relative mt-8 flex justify-center gap-2 sm:gap-4 flex-wrap">
+      <a href="https://github.com/yasamanmrz" target="_blank" class="socialBtn">GITHUB</a>
+      <a href="https://www.linkedin.com/in/yasaman-mirzaei-b9499537b" target="_blank" class="socialBtn">LINKEDIN</a>
+      <a href="https://www.instagram.com/yasaman_dev?igsh=MWZkMGNmazlidTV3cQ==" target="_blank" class="socialBtn">INSTAGRAM</a>
+    </div>
+    <div class="relative mt-8 text-center text-xs tracking-[4px] text-white/40 animate-pulse">
+      CREATED WITH ❤️
+    </div>
+  </div>
+
+</div>
+</div>
+<audio id="bgMusic" loop><source src="assets/music/epic-battle-153400.mp3" type="audio/mp3"></audio> 
+</body>
+<script src="assets/js/master.js"></script>
+</html>
